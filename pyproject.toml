@@ -1,0 +1,17 @@
+[project]
+name = "breast-cancer-xgb-api"
+version = "0.1.0"
+description = "XGBoost breast cancer classifier with FastAPI"
+requires-python = ">=3.11"
+
+dependencies = [
+    "fastapi",
+    "uvicorn[standard]",
+    "xgboost",
+    "scikit-learn==1.7.2",
+    "pandas",
+    "numpy",
+]
+
+[tool.uv]
+index-url = "https://pypi.org/simple"
